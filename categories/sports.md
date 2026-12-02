@@ -80,6 +80,8 @@ Sports apps use subscription paywalls to communicate value and convert users int
 | DAZN: Stream Live Sports | $2.60K | No Free Trial - Soft Paywall | [Open](../apps/dazn-stream-live-sports-1129523589.md) |
 | Easy Stats for Basketball | $2.46K | Free Trial - Soft Paywall | [Open](../apps/easy-stats-for-basketball-561687907.md) |
 | Techne Futbol: Soccer Training | $2.26K | No Free Trial - Soft Paywall | [Open](../apps/techne-futbol-soccer-training-1298569303.md) |
+| Jump AI: Jump Higher, Faster | $2.10K | Free Trial - Hard Paywall | [Open](../apps/jump-ai-jump-higher-faster-6748652914.md) |
+| Fantasy Football Hub: FPL Live | $2.00K | No Free Trial - Soft Paywall | [Open](../apps/fantasy-football-hub-fpl-live-1513399239.md) |
 | Tennis Channel | $1.91K | No Free Trial - Soft Paywall | [Open](../apps/tennis-channel-651092377.md) |
 | HuntStand: GPS Maps & Tools | $1.37K | No Free Trial - Soft Paywall | [Open](../apps/huntstand-gps-maps-and-tools-778772892.md) |
 | Real - Sports | $976 | No Free Trial - Soft Paywall | [Open](../apps/real-sports-1514546162.md) |

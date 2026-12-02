@@ -190,6 +190,10 @@ Photo and video apps often rely on creative control, premium features, editing c
 | Groupsy by Photobucket | $2.36K | No Free Trial - Soft Paywall | [Open](../apps/groupsy-by-photobucket-314439840.md) |
 | Wink: Video Enhancer & Editor | $2.26K | Free Trial - Soft Paywall, No Free Trial - Soft Paywall, Currency Paywall | [Open](../apps/wink-video-enhancer-and-editor-1594288016.md) |
 | Funimate Video & Motion Editor | $2.18K | Free Trial - Soft Paywall | [Open](../apps/funimate-video-and-motion-editor-844570015.md) |
+| GoPhoto:AI Photo & Video Maker | $2.09K | No Free Trial - Soft Paywall | [Open](../apps/gophoto-ai-photo-and-video-maker-6479585500.md) |
+| TouchRetouch | $2.04K | Free Trial - Soft Paywall | [Open](../apps/touchretouch-373311252.md) |
+| Smartist: Art Preview on Wall | $1.98K | Free Trial - Soft Paywall | [Open](../apps/smartist-art-preview-on-wall-1505234753.md) |
+| Stop Motion Studio | $1.96K | No Free Trial - Soft Paywall | [Open](../apps/stop-motion-studio-441651297.md) |
 
 ## What to study
 

@@ -30,6 +30,9 @@ Books apps use subscription paywalls to communicate value and convert users into
 | JoyRead – Novels & Dramas | $2.34K | No Free Trial - Soft Paywall, Currency Paywall | [Open](../apps/joyread-novels-and-dramas-1551079603.md) |
 | Literie | $2.33K | No Free Trial - Soft Paywall, Currency Paywall | [Open](../apps/literie-6450409461.md) |
 | Novelink | $2.25K | No Free Trial - Soft Paywall | [Open](../apps/novelink-1604293840.md) |
+| Novelmark-Romance Books | $2.15K | No Free Trial - Soft Paywall | [Open](../apps/novelmark-romance-books-6670785064.md) |
+| Fantales | $1.92K | Currency Paywall | [Open](../apps/fantales-6746925273.md) |
+| Doodle Goods: Coloring Book | $1.92K | Free Trial - Soft Paywall | [Open](../apps/doodle-goods-coloring-book-6748796378.md) |
 
 ## What to study
 

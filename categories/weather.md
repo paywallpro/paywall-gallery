@@ -18,6 +18,7 @@ Weather apps use subscription paywalls to communicate value and convert users in
 | iKitesurf: Weather & Waves | $2.65K | Free Trial - Soft Paywall | [Open](../apps/ikitesurf-weather-and-waves-555643284.md) |
 | OpenSnow | $2.35K | No Free Trial - Soft Paywall | [Open](../apps/opensnow-780890907.md) |
 | NOAA Marine Weather & Forecast | $2.35K | Free Trial - Soft Paywall | [Open](../apps/noaa-marine-weather-and-forecast-1246091778.md) |
+| Snow-Forecast: Ski Weather | $1.95K | No Free Trial - Soft Paywall | [Open](../apps/snow-forecast-ski-weather-418032026.md) |
 
 ## What to study
 

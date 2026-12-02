@@ -271,6 +271,13 @@ Education apps use subscription paywalls to communicate value and convert users 
 | Pinkfong Shapes & Colors | $2.24K | No Free Trial - Soft Paywall | [Open](../apps/pinkfong-shapes-and-colors-1203201644.md) |
 | Learn French – Studycat | $2.18K | Free Trial - Soft Paywall | [Open](../apps/learn-french-studycat-870598631.md) |
 | Dress up Games for Little Girl | $2.18K | Free Trial - Soft Paywall | [Open](../apps/dress-up-games-for-little-girl-1643124562.md) |
+| Pinna: Audio stories for kids | $2.17K | Free Trial - Soft Paywall | [Open](../apps/pinna-audio-stories-for-kids-1218953380.md) |
+| News-O-Matic: Reading for Kids | $2.11K | Free Trial - Soft Paywall | [Open](../apps/news-o-matic-reading-for-kids-578023255.md) |
+| Barnyard Games For Kids | $2.08K | Free Trial - Soft Paywall | [Open](../apps/barnyard-games-for-kids-498685080.md) |
+| MindPal - Brain Training Games | $2.04K | Free Trial - Soft Paywall | [Open](../apps/mindpal-brain-training-games-1457846652.md) |
+| Plant Identifier: ChatPlant AI | $2.01K | Free Trial - Soft Paywall | [Open](../apps/plant-identifier-chatplant-ai-6463208251.md) |
+| Curious World: Games for Kids | $1.94K | Free Trial - Soft Paywall | [Open](../apps/curious-world-games-for-kids-994556645.md) |
+| Symbolab - AI Math Solver App | $1.93K | Free Trial - Soft Paywall | [Open](../apps/symbolab-ai-math-solver-app-876942533.md) |
 | LEGO® DUPLO® MARVEL | $992 | No Free Trial - Soft Paywall | [Open](../apps/lego-duplo-marvel-1573101225.md) |
 
 ## What to study

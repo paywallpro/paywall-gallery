@@ -43,7 +43,7 @@ Free trials can make a paid subscription feel easier to start. They are especial
 | Hallow: Prayer & Meditation | Reference | [Open](../apps/hallow-prayer-and-meditation-1405323394.md) |
 | Taimi LGBTQ+ Dating & Chat App | Social Networking | [Open](../apps/taimi-lgbtq-dating-and-chat-app-1282966364.md) |
 | Zoom Workplace | Business | [Open](../apps/zoom-workplace-546505307.md) |
-| Joi - Live Stream | Social Networking | [Open](../apps/joi-live-stream-1497699883.md) |
+| Joie: Make New Friends & Chat | Lifestyle | [Open](../apps/joie-make-new-friends-and-chat-1497699883.md) |
 | Speak: Language Learning | Education | [Open](../apps/speak-language-learning-1286609883.md) |
 | Peacock TV: Stream TV & Movies | Entertainment | [Open](../apps/peacock-tv-stream-tv-and-movies-1508186374.md) |
 | The League: Intelligent Dating | Lifestyle | [Open](../apps/the-league-intelligent-dating-893653132.md) |
@@ -1740,8 +1740,56 @@ Free trials can make a paid subscription feel easier to start. They are especial
 | Famefy: AI Live Stream & Fans | Entertainment | [Open](../apps/famefy-ai-live-stream-and-fans-6449603689.md) |
 | Dress up Games for Little Girl | Education | [Open](../apps/dress-up-games-for-little-girl-1643124562.md) |
 | 2RedBeans两颗红豆 Asian dating app | Social Networking | [Open](../apps/2redbeans-asian-dating-app-837590707.md) |
+| Pinna: Audio stories for kids | Education | [Open](../apps/pinna-audio-stories-for-kids-1218953380.md) |
+| Orthodox Bible | Reference | [Open](../apps/orthodox-bible-6446212792.md) |
+| TV Remote for Roku · | Utilities | [Open](../apps/tv-remote-for-roku-6471626032.md) |
+| Planner Pro - Daily Planner | Productivity | [Open](../apps/planner-pro-daily-planner-571588936.md) |
+| Novelmark-Romance Books | Books | [Open](../apps/novelmark-romance-books-6670785064.md) |
+| Calculator Air: AI Math Solver | Utilities | [Open](../apps/calculator-air-ai-math-solver-1173365557.md) |
+| Photo to PDF Convert Scanner + | Business | [Open](../apps/photo-to-pdf-convert-scanner-1495971405.md) |
+| Diamond Painting: Antistress | Lifestyle | [Open](../apps/diamond-painting-antistress-6745960433.md) |
+| BlackVue | Lifestyle | [Open](../apps/blackvue-1049209637.md) |
 | Replika - AI Friend | Health & Fitness | [Open](../apps/replika-ai-friend-1158555867.md) |
+| AI Logo Maker: Graphic Design | Graphics & Design | [Open](../apps/ai-logo-maker-graphic-design-1143390028.md) |
+| Litstick - Best Stickers App | Social Networking | [Open](../apps/litstick-best-stickers-app-1472619338.md) |
+| News-O-Matic: Reading for Kids | Education | [Open](../apps/news-o-matic-reading-for-kids-578023255.md) |
+| Emoji Maker: Sticker & Meme | Utilities | [Open](../apps/emoji-maker-sticker-and-meme-6745732077.md) |
+| Jump AI: Jump Higher, Faster | Sports | [Open](../apps/jump-ai-jump-higher-faster-6748652914.md) |
+| Sole Retriever - Sneakers | Shopping | [Open](../apps/sole-retriever-sneakers-1553374770.md) |
+| TNT MINE PACKS | Entertainment | [Open](../apps/tnt-mine-packs-6751052612.md) |
+| GoPhoto:AI Photo & Video Maker | Photo & Video | [Open](../apps/gophoto-ai-photo-and-video-maker-6479585500.md) |
+| Data Transfer - MobileTrans | Utilities | [Open](../apps/data-transfer-mobiletrans-1545867834.md) |
+| Barnyard Games For Kids | Education | [Open](../apps/barnyard-games-for-kids-498685080.md) |
+| Light: Chair Yoga Plan | Health & Fitness | [Open](../apps/light-chair-yoga-plan-1635707277.md) |
+| AI Summary - Meeting Notes | Utilities | [Open](../apps/ai-summary-meeting-notes-6451444706.md) |
+| Notability: AI Notes & Study | Productivity | [Open](../apps/notability-ai-notes-and-study-360593530.md) |
+| stoic. journal & mental health | Health & Fitness | [Open](../apps/stoic-journal-and-mental-health-1312926037.md) |
+| No Contact Tracker & Move On | Lifestyle | [Open](../apps/no-contact-tracker-and-move-on-6742336248.md) |
+| ServerLife - Tip Tracker | Finance | [Open](../apps/serverlife-tip-tracker-1098987860.md) |
+| The New York Review of Books | Magazines & Newspapers | [Open](../apps/the-new-york-review-of-books-1231571379.md) |
+| MindPal - Brain Training Games | Education | [Open](../apps/mindpal-brain-training-games-1457846652.md) |
+| TouchRetouch | Photo & Video | [Open](../apps/touchretouch-373311252.md) |
+| Spartan Forge: Hunt | Navigation | [Open](../apps/spartan-forge-hunt-1562873100.md) |
+| Movie Night: Film & TV Picker | Entertainment | [Open](../apps/movie-night-film-and-tv-picker-1554471846.md) |
+| Dashlane Password Manager | Productivity | [Open](../apps/dashlane-password-manager-517914548.md) |
+| Plant Identifier: ChatPlant AI | Education | [Open](../apps/plant-identifier-chatplant-ai-6463208251.md) |
+| Fantasy Football Hub: FPL Live | Sports | [Open](../apps/fantasy-football-hub-fpl-live-1513399239.md) |
+| Smartist: Art Preview on Wall | Photo & Video | [Open](../apps/smartist-art-preview-on-wall-1505234753.md) |
+| KOCOWA+: K-Dramas, Movies & TV | Entertainment | [Open](../apps/kocowa-k-dramas-movies-and-tv-1222389576.md) |
+| BeBlessedMe | Reference | [Open](../apps/beblessedme-6480235250.md) |
+| iFunny－funny videos，memes，GIFs | Entertainment | [Open](../apps/ifunny-funny-videos-memes-gifs-429610587.md) |
+| Stop Motion Studio | Photo & Video | [Open](../apps/stop-motion-studio-441651297.md) |
+| Snow-Forecast: Ski Weather | Weather | [Open](../apps/snow-forecast-ski-weather-418032026.md) |
+| PRO CHARTS - Marine Navigation | Navigation | [Open](../apps/pro-charts-marine-navigation-451093694.md) |
+| PlaceMaker Route Planner | Navigation | [Open](../apps/placemaker-route-planner-951375734.md) |
+| Screen Mirroring App: Smart TV | Utilities | [Open](../apps/screen-mirroring-app-smart-tv-6471257645.md) |
+| Curious World: Games for Kids | Education | [Open](../apps/curious-world-games-for-kids-994556645.md) |
+| Symbolab - AI Math Solver App | Education | [Open](../apps/symbolab-ai-math-solver-app-876942533.md) |
+| tellonym - ask me anything | Social Networking | [Open](../apps/tellonym-ask-me-anything-1265133033.md) |
+| Doodle Goods: Coloring Book | Books | [Open](../apps/doodle-goods-coloring-book-6748796378.md) |
+| AI Interior Design - Interio | Graphics & Design | [Open](../apps/ai-interior-design-interio-6502518332.md) |
 | Tennis Channel | Sports | [Open](../apps/tennis-channel-651092377.md) |
+| Widgetable: BFF on Your Screen | Social Networking | [Open](../apps/widgetable-bff-on-your-screen-1641107226.md) |
 | Balance: Meditation & Sleep | Health & Fitness | [Open](../apps/balance-meditation-and-sleep-1361356590.md) |
 | QUITTR - Break Free Now | Health & Fitness | [Open](../apps/quittr-break-free-now-6532588521.md) |
 | HuntStand: GPS Maps & Tools | Sports | [Open](../apps/huntstand-gps-maps-and-tools-778772892.md) |

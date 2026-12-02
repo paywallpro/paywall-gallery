@@ -142,6 +142,12 @@ Utilities apps use subscription paywalls to communicate value and convert users 
 | Facemoji AI Emoji Keyboard | $2.35K | Free Trial - Soft Paywall | [Open](../apps/facemoji-ai-emoji-keyboard-1103138272.md) |
 | Remote for RokuTV, Smart TV | $2.33K | No Free Trial - Soft Paywall, Free Trial - Soft Paywall | [Open](../apps/remote-for-rokutv-smart-tv-6456797662.md) |
 | Koala Novel-Daily Web Stories | $2.23K | Currency Paywall | [Open](../apps/koala-novel-daily-web-stories-6469987207.md) |
+| TV Remote for Roku · | $2.17K | Free Trial - Soft Paywall | [Open](../apps/tv-remote-for-roku-6471626032.md) |
+| Calculator Air: AI Math Solver | $2.15K | Free Trial - Soft Paywall | [Open](../apps/calculator-air-ai-math-solver-1173365557.md) |
+| Emoji Maker: Sticker & Meme | $2.10K | Free Trial - Soft Paywall | [Open](../apps/emoji-maker-sticker-and-meme-6745732077.md) |
+| Data Transfer - MobileTrans | $2.08K | No Free Trial - Soft Paywall | [Open](../apps/data-transfer-mobiletrans-1545867834.md) |
+| AI Summary - Meeting Notes | $2.07K | Free Trial - Soft Paywall | [Open](../apps/ai-summary-meeting-notes-6451444706.md) |
+| Screen Mirroring App: Smart TV | $1.94K | Free Trial - Soft Paywall | [Open](../apps/screen-mirroring-app-smart-tv-6471257645.md) |
 
 ## What to study
 

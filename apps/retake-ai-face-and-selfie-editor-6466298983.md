@@ -1,7 +1,7 @@
 ---
 app_name: "Retake AI Face & Selfie Editor"
 app_id: 6466298983
-developer: "DEEP FLOW SOFTWARE SERVICES"
+developer: "CODEWAY TECHNOLOGIES - FZCO"
 category: "Photo & Video"
 paywall_type: "Free Trial - Soft Paywall"
 pricing_model: "1 offer set across week, year"
@@ -32,7 +32,7 @@ View full case on PaywallPro:
 
 ## Snapshot
 
-Retake AI Face & Selfie Editor is a Photo & Video app by DEEP FLOW SOFTWARE SERVICES. This compact public preview highlights representative iOS subscription paywall screens from the US storefront.
+Retake AI Face & Selfie Editor is a Photo & Video app by CODEWAY TECHNOLOGIES - FZCO. This compact public preview highlights representative iOS subscription paywall screens from the US storefront.
 
 Its paywall is a useful reference for studying how apps in the Photo & Video category present subscription value, structure pricing, use trials, and reduce purchase friction.
 

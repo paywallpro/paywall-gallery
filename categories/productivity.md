@@ -148,6 +148,9 @@ Productivity apps often convert users by selling time savings, professional outp
 | ViVi Keyboard: Theme & Chatbot | $2.34K | Free Trial - Soft Paywall | [Open](../apps/vivi-keyboard-theme-and-chatbot-1614398935.md) |
 | AnyList: Grocery Shopping List | $2.24K | No Free Trial - Soft Paywall | [Open](../apps/anylist-grocery-shopping-list-522167641.md) |
 | ArrangeUs | $2.18K | Free Trial - Soft Paywall | [Open](../apps/arrangeus-1502182540.md) |
+| Planner Pro - Daily Planner | $2.16K | Free Trial - Soft Paywall | [Open](../apps/planner-pro-daily-planner-571588936.md) |
+| Notability: AI Notes & Study | $2.07K | No Free Trial - Soft Paywall | [Open](../apps/notability-ai-notes-and-study-360593530.md) |
+| Dashlane Password Manager | $2.02K | No Free Trial - Soft Paywall | [Open](../apps/dashlane-password-manager-517914548.md) |
 
 ## What to study
 

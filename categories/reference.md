@@ -58,6 +58,8 @@ Reference apps use subscription paywalls to communicate value and convert users 
 | Banknote Identifier - NoteScan | $2.60K | Free Trial - Soft Paywall | [Open](../apps/banknote-identifier-notescan-6478563047.md) |
 | Ascension: Catholic Bible | $2.48K | No Free Trial - Soft Paywall | [Open](../apps/ascension-catholic-bible-1660909501.md) |
 | Daily Devotional For Women App | $2.35K | Free Trial - Soft Paywall | [Open](../apps/daily-devotional-for-women-app-1097349139.md) |
+| Orthodox Bible | $2.17K | No Free Trial - Soft Paywall | [Open](../apps/orthodox-bible-6446212792.md) |
+| BeBlessedMe | $1.97K | No Free Trial - Hard Paywall | [Open](../apps/beblessedme-6480235250.md) |
 
 ## What to study
 

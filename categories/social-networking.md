@@ -12,7 +12,6 @@ Social Networking apps use subscription paywalls to communicate value and conver
 | Yubo: Chat Meet & Make Friends | $807.31K | No Free Trial - Soft Paywall, Free Trial - Soft Paywall | [Open](../apps/yubo-chat-meet-and-make-friends-1038653883.md) |
 | Text Me - Phone Call + Texting | $727.67K | No Free Trial - Soft Paywall | [Open](../apps/text-me-phone-call-texting-514485964.md) |
 | Taimi LGBTQ+ Dating & Chat App | $653.64K | No Free Trial - Soft Paywall | [Open](../apps/taimi-lgbtq-dating-and-chat-app-1282966364.md) |
-| Joi - Live Stream | $640.86K | Free Trial - Soft Paywall, Currency Paywall | [Open](../apps/joi-live-stream-1497699883.md) |
 | Marco Polo - Video Messenger | $321.44K | Free Trial - Soft Paywall, No Free Trial - Soft Paywall | [Open](../apps/marco-polo-video-messenger-912561374.md) |
 | Life360: Family Safety & GPS | $308.52K | Free Trial - Soft Paywall | [Open](../apps/life360-family-safety-and-gps-384830320.md) |
 | Plenty of Fish : Dating App | $291.24K | No Free Trial - Soft Paywall | [Open](../apps/plenty-of-fish-dating-app-389638243.md) |
@@ -102,6 +101,9 @@ Social Networking apps use subscription paywalls to communicate value and conver
 | Muslima: Halal Muslim Dating | $2.77K | No Free Trial - Soft Paywall | [Open](../apps/muslima-halal-muslim-dating-1580680952.md) |
 | EliteSingles: Elevated Dating | $2.56K | No Free Trial - Soft Paywall | [Open](../apps/elitesingles-elevated-dating-6444870384.md) |
 | 2RedBeans两颗红豆 Asian dating app | $2.17K | No Free Trial - Soft Paywall | [Open](../apps/2redbeans-asian-dating-app-837590707.md) |
+| Litstick - Best Stickers App | $2.12K | Free Trial - Soft Paywall | [Open](../apps/litstick-best-stickers-app-1472619338.md) |
+| tellonym - ask me anything | $1.92K | No Free Trial - Soft Paywall | [Open](../apps/tellonym-ask-me-anything-1265133033.md) |
+| Widgetable: BFF on Your Screen | $1.89K | No Free Trial - Soft Paywall, Currency Paywall | [Open](../apps/widgetable-bff-on-your-screen-1641107226.md) |
 
 ## What to study
 

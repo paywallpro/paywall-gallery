@@ -23,6 +23,9 @@ Navigation apps use subscription paywalls to communicate value and convert users
 | GOHUNT: Research & Maps | $2.74K | Free Trial - Soft Paywall | [Open](../apps/gohunt-research-and-maps-1500630352.md) |
 | RoadWarrior Route Planner | $2.33K | Free Trial - Soft Paywall | [Open](../apps/roadwarrior-route-planner-959621658.md) |
 | New York Subway MTA Map NYC | $2.18K | Free Trial - Soft Paywall, No Free Trial - Soft Paywall | [Open](../apps/new-york-subway-mta-map-nyc-369691844.md) |
+| Spartan Forge: Hunt | $2.02K | Free Trial - Soft Paywall | [Open](../apps/spartan-forge-hunt-1562873100.md) |
+| PRO CHARTS - Marine Navigation | $1.95K | Free Trial - Soft Paywall | [Open](../apps/pro-charts-marine-navigation-451093694.md) |
+| PlaceMaker Route Planner | $1.94K | No Free Trial - Soft Paywall | [Open](../apps/placemaker-route-planner-951375734.md) |
 
 ## What to study
 

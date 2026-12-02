@@ -35,6 +35,7 @@ Finance apps use subscription paywalls to communicate value and convert users in
 | GoMining: BTC Mining & Finance | $2.88K | No Free Trial - Soft Paywall | [Open](../apps/gomining-btc-mining-and-finance-1622100275.md) |
 | Stock Scanner Screener AI | $2.68K | No Free Trial - Soft Paywall | [Open](../apps/stock-scanner-screener-ai-1531994046.md) |
 | Bills Organizer & Reminder | $2.56K | No Free Trial - Soft Paywall | [Open](../apps/bills-organizer-and-reminder-1352782733.md) |
+| ServerLife - Tip Tracker | $2.05K | Free Trial - Soft Paywall | [Open](../apps/serverlife-tip-tracker-1098987860.md) |
 
 ## What to study
 

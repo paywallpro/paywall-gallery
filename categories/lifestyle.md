@@ -10,6 +10,7 @@ Lifestyle apps often convert by selling better outcomes, personalization, confid
 |---|---:|---|---|
 | Tinder Dating App: Date & Chat | $921.50K | No Free Trial - Soft Paywall | [Open](../apps/tinder-dating-app-date-and-chat-547702041.md) |
 | PURE: Open-Minded Dating App | $752.12K | No Free Trial - Soft Paywall | [Open](../apps/pure-open-minded-dating-app-690661663.md) |
+| Joie: Make New Friends & Chat | $640.86K | Free Trial - Soft Paywall, Currency Paywall | [Open](../apps/joie-make-new-friends-and-chat-1497699883.md) |
 | The League: Intelligent Dating | $589.13K | No Free Trial - Soft Paywall | [Open](../apps/the-league-intelligent-dating-893653132.md) |
 | TP-Link Tapo | $397.31K | No Free Trial - Soft Paywall | [Open](../apps/tp-link-tapo-1472718009.md) |
 | Paperless Post: Invitations | $255.41K | Currency Paywall | [Open](../apps/paperless-post-invitations-489940389.md) |
@@ -110,6 +111,10 @@ Lifestyle apps often convert by selling better outcomes, personalization, confid
 | Astro Future - Daily Horoscope | $3.06K | Free Trial - Soft Paywall | [Open](../apps/astro-future-daily-horoscope-1119123378.md) |
 | April - Oil Painting by Number | $2.94K | Free Trial - Soft Paywall | [Open](../apps/april-oil-painting-by-number-1360270159.md) |
 | Find my Friends, Phone: Findit | $2.73K | No Free Trial - Soft Paywall | [Open](../apps/find-my-friends-phone-findit-6744336663.md) |
+| Diamond Painting: Antistress | $2.15K | Currency Paywall, No Free Trial - Soft Paywall | [Open](../apps/diamond-painting-antistress-6745960433.md) |
+| BlackVue | $2.14K | Free Trial - Soft Paywall | [Open](../apps/blackvue-1049209637.md) |
+| No Contact Tracker & Move On | $2.06K | No Free Trial - Soft Paywall | [Open](../apps/no-contact-tracker-and-move-on-6742336248.md) |
+| Achat India: Chat & AI Notes | $1.97K | Currency Paywall | [Open](../apps/achat-india-chat-and-ai-notes-6746786999.md) |
 
 ## What to study
 

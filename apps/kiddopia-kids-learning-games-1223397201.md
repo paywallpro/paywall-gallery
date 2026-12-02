@@ -6,7 +6,7 @@ category: "Education"
 paywall_type: "No Free Trial - Soft Paywall"
 pricing_model: "1 offer set across month, year"
 mrr: "$432.37K"
-rating: 4.35
+rating: 4.34
 versions_count: 6
 offers:
   - period: "month"
@@ -85,7 +85,7 @@ This pattern is useful for studying how the app presents subscription value, red
 
 | Metric | Value |
 |---|---:|
-| App Store rating | 4.35 |
+| App Store rating | 4.34 |
 | Category rank | #56 |
 | Estimated MRR | $432.37K |
 | Avg daily revenue | Not available |

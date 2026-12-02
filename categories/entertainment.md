@@ -143,6 +143,10 @@ Entertainment apps often rely on content value, exclusive access, free trials, a
 | Blush: AI Dating Simulator | $2.31K | No Free Trial - Soft Paywall | [Open](../apps/blush-ai-dating-simulator-1641301004.md) |
 | Kindroid: Your Personal AI | $2.22K | No Free Trial - Soft Paywall | [Open](../apps/kindroid-your-personal-ai-6451038161.md) |
 | Famefy: AI Live Stream & Fans | $2.18K | Free Trial - Soft Paywall | [Open](../apps/famefy-ai-live-stream-and-fans-6449603689.md) |
+| TNT MINE PACKS | $2.09K | Free Trial - Soft Paywall | [Open](../apps/tnt-mine-packs-6751052612.md) |
+| Movie Night: Film & TV Picker | $2.02K | Free Trial - Soft Paywall | [Open](../apps/movie-night-film-and-tv-picker-1554471846.md) |
+| KOCOWA+: K-Dramas, Movies & TV | $1.97K | Free Trial - Soft Paywall | [Open](../apps/kocowa-k-dramas-movies-and-tv-1222389576.md) |
+| iFunny－funny videos，memes，GIFs | $1.97K | No Free Trial - Soft Paywall | [Open](../apps/ifunny-funny-videos-memes-gifs-429610587.md) |
 
 ## What to study
 
