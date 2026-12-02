@@ -1,7 +1,7 @@
 ---
 title: Gallery Increments
 description: Historical increment records — one file per gallery app-count expansion.
-generated_at: 2026-11-26
+generated_at: 2026-12-02
 ---
 
 # Gallery Increments
@@ -34,6 +34,7 @@ Examples:
 
 | Date | Range | Added | File |
 |------|------|-----:|------|
+| 2026-12-02 | 1760 → 1810 | 50 | [2026-12-02-1760-to-1810.md](2026-12-02-1760-to-1810.md) |
 | 2026-11-26 | 1710 → 1760 | 50 | [2026-11-26-1710-to-1760.md](2026-11-26-1710-to-1760.md) |
 | 2026-11-11 | 1660 → 1710 | 50 | [2026-11-11-1660-to-1710.md](2026-11-11-1660-to-1710.md) |
 | 2026-11-04 | 1610 → 1660 | 50 | [2026-11-04-1610-to-1660.md](2026-11-04-1610-to-1660.md) |
