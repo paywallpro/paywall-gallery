@@ -37,7 +37,6 @@ Health & Fitness apps use subscription paywalls to communicate value and convert
 | Breethe: Sleep & Meditation | $74.04K | Free Trial - Soft Paywall | [Open](../apps/breethe-sleep-and-meditation-920161006.md) |
 | Carb Manager: Keto & Macro Log | $73.27K | No Free Trial - Soft Paywall | [Open](../apps/carb-manager-keto-and-macro-log-410089731.md) |
 | Alive by Whitney Simmons | $69.52K | Free Trial - Soft Paywall | [Open](../apps/alive-by-whitney-simmons-1488020055.md) |
-| HitMeal－Calorie & Food Tracker | $69.25K | Free Trial - Soft Paywall | [Open](../apps/hitmeal-calorie-and-food-tracker-1544461026.md) |
 | FitOn Workouts & Fitness Plans | $69.05K | No Free Trial - Soft Paywall | [Open](../apps/fiton-workouts-and-fitness-plans-1442473191.md) |
 | SHRED: Gym & Home Workouts | $68.57K | Free Trial - Soft Paywall | [Open](../apps/shred-gym-and-home-workouts-1439828095.md) |
 | White Noise Deep Sleep Sounds | $68.31K | Free Trial - Soft Paywall | [Open](../apps/white-noise-deep-sleep-sounds-1083248251.md) |
@@ -58,7 +57,6 @@ Health & Fitness apps use subscription paywalls to communicate value and convert
 | Foodvisor - AI Calorie Counter | $43.08K | No Free Trial - Soft Paywall, Free Trial - Soft Paywall | [Open](../apps/foodvisor-ai-calorie-counter-1064020872.md) |
 | Ride with GPS: Bike Navigation | $38.90K | Free Trial - Soft Paywall, No Free Trial - Soft Paywall | [Open](../apps/ride-with-gps-bike-navigation-893687399.md) |
 | ASICS Runkeeper—Run Tracker | $38.74K | No Free Trial - Soft Paywall, Free Trial - Soft Paywall | [Open](../apps/asics-runkeeper-run-tracker-300235330.md) |
-| OnSkin: Beauty Product Scanner | $38.53K | Free Trial - Soft Paywall | [Open](../apps/onskin-beauty-product-scanner-1630768985.md) |
 | Happy Scale | $38.34K | Free Trial - Soft Paywall | [Open](../apps/happy-scale-532430574.md) |
 | RP Diet Coach & Planner | $37.26K | No Free Trial - Soft Paywall | [Open](../apps/rp-diet-coach-and-planner-1330041267.md) |
 | Wellthly-Feel Heart Rhythm | $35.72K | No Free Trial - Soft Paywall | [Open](../apps/wellthly-feel-heart-rhythm-6739807377.md) |
@@ -116,7 +114,6 @@ Health & Fitness apps use subscription paywalls to communicate value and convert
 | BetterSleep: Relax and Sleep | $7.87K | Free Trial - Soft Paywall | [Open](../apps/bettersleep-relax-and-sleep-314498713.md) |
 | iCardiac: Heart Rate & Health | $7.58K | No Free Trial - Soft Paywall, Free Trial - Soft Paywall | [Open](../apps/icardiac-heart-rate-and-health-6468660073.md) |
 | AccuRate Heart Rate Monitor | $7.42K | Free Trial - Soft Paywall | [Open](../apps/accurate-heart-rate-monitor-1600041931.md) |
-| InPulse - Heart Rate Monitor | $7.32K | Free Trial - Soft Paywall | [Open](../apps/inpulse-heart-rate-monitor-1489944782.md) |
 | MWH: Pilates Sculpt Strength | $7.27K | Free Trial - Soft Paywall | [Open](../apps/mwh-pilates-sculpt-strength-1488181674.md) |
 | Carbon - Macro Coach & Tracker | $7.08K | No Free Trial - Soft Paywall | [Open](../apps/carbon-macro-coach-and-tracker-1437820611.md) |
 | LazyFit: Workout For Beginners | $7.07K | Free Trial - Soft Paywall, No Free Trial - Soft Paywall | [Open](../apps/lazyfit-workout-for-beginners-1669413773.md) |

@@ -324,7 +324,6 @@ Free trials can make a paid subscription feel easier to start. They are especial
 | Alive by Whitney Simmons | Health & Fitness | [Open](../apps/alive-by-whitney-simmons-1488020055.md) |
 | FaceLab: Face Age, Hair Filter | Photo & Video | [Open](../apps/facelab-face-age-hair-filter-1530776865.md) |
 | Jobber Field Service Software | Business | [Open](../apps/jobber-field-service-software-1014146758.md) |
-| HitMeal－Calorie & Food Tracker | Health & Fitness | [Open](../apps/hitmeal-calorie-and-food-tracker-1544461026.md) |
 | Blinq: Digital Business Card | Business | [Open](../apps/blinq-digital-business-card-1324102258.md) |
 | Skylight App | Photo & Video | [Open](../apps/skylight-app-1438779037.md) |
 | FitOn Workouts & Fitness Plans | Health & Fitness | [Open](../apps/fiton-workouts-and-fitness-plans-1442473191.md) |
@@ -476,7 +475,6 @@ Free trials can make a paid subscription feel easier to start. They are especial
 | Chordify: Songs, Chords, Tuner | Music | [Open](../apps/chordify-songs-chords-tuner-1073624757.md) |
 | LEGO® DUPLO® World | Education | [Open](../apps/lego-duplo-world-1458749093.md) |
 | Betternet VPN: Best VPN Proxy | Productivity | [Open](../apps/betternet-vpn-best-vpn-proxy-946659216.md) |
-| Fonts Art: Keyboard for iPhone | Utilities | [Open](../apps/fonts-art-keyboard-for-iphone-1480383173.md) |
 | PhotoApp - AI Photo Enhancer | Photo & Video | [Open](../apps/photoapp-ai-photo-enhancer-1596089614.md) |
 | Reddit | News | [Open](../apps/reddit-1064216828.md) |
 | Truecaller: Premium Caller ID | Utilities | [Open](../apps/truecaller-premium-caller-id-448142450.md) |
@@ -521,7 +519,6 @@ Free trials can make a paid subscription feel easier to start. They are especial
 | Grammarly: AI Keyboard & Notes | Productivity | [Open](../apps/grammarly-ai-keyboard-and-notes-1158877342.md) |
 | Dwell: Audio Bible | Reference | [Open](../apps/dwell-audio-bible-1343917374.md) |
 | Salams: Halal Muslim Marriage | Social Networking | [Open](../apps/salams-halal-muslim-marriage-965359176.md) |
-| OnSkin: Beauty Product Scanner | Health & Fitness | [Open](../apps/onskin-beauty-product-scanner-1630768985.md) |
 | Linemate: Find Your Next Bet | Sports | [Open](../apps/linemate-find-your-next-bet-1635246793.md) |
 | HOMER: Fun Learning For Kids | Education | [Open](../apps/homer-fun-learning-for-kids-601437586.md) |
 | Viki: Asian Dramas, Movies, TV | Entertainment | [Open](../apps/viki-asian-dramas-movies-tv-445553058.md) |
@@ -591,7 +588,6 @@ Free trials can make a paid subscription feel easier to start. They are especial
 | MOMO陌陌-视频交友与语音聊天平台 | Social Networking | [Open](../apps/momo-448165862.md) |
 | LA Times | News | [Open](../apps/la-times-373238146.md) |
 | iScanner: PDF Document Scanner | Business | [Open](../apps/iscanner-pdf-document-scanner-1040093707.md) |
-| BrainGain - Brain Training | Education | [Open](../apps/braingain-brain-training-6475691697.md) |
 | Quiz AI: Homework Helper | Education | [Open](../apps/quiz-ai-homework-helper-6479678271.md) |
 | Antique Identifier Zophi | Photo & Video | [Open](../apps/antique-identifier-zophi-6745821219.md) |
 | GROWLR: Gay Bears Near You | Social Networking | [Open](../apps/growlr-gay-bears-near-you-393402212.md) |
@@ -613,7 +609,6 @@ Free trials can make a paid subscription feel easier to start. They are especial
 | AI Music: Cover & Song Maker | Music | [Open](../apps/ai-music-cover-and-song-maker-6529535168.md) |
 | eMeals - Healthy Meal Plans | Food & Drink | [Open](../apps/emeals-healthy-meal-plans-575756462.md) |
 | TOR Browser: OrNET Onion + VPN | Productivity | [Open](../apps/tor-browser-ornet-onion-vpn-1177964608.md) |
-| ChatOn AI - Chat Bot Assistant | Productivity | [Open](../apps/chaton-ai-chat-bot-assistant-1661308505.md) |
 | Aha World: Avatar & Family Fun | Education | [Open](../apps/aha-world-avatar-and-family-fun-6444042347.md) |
 | Pic Stitch - Collage Editor | Photo & Video | [Open](../apps/pic-stitch-collage-editor-454768104.md) |
 | Reuters - Breaking World News | News | [Open](../apps/reuters-breaking-world-news-602660809.md) |
@@ -798,10 +793,8 @@ Free trials can make a paid subscription feel easier to start. They are especial
 | Home AI - AI Interior Design | Graphics & Design | [Open](../apps/home-ai-ai-interior-design-6464476667.md) |
 | SCRL: Photo Collage Maker | Photo & Video | [Open](../apps/scrl-photo-collage-maker-1289057196.md) |
 | AllTrails: Hike, Bike & Run | Health & Fitness | [Open](../apps/alltrails-hike-bike-and-run-405075943.md) |
-| Coin ID: Coin Value Identifier | Reference | [Open](../apps/coin-id-coin-value-identifier-1665672552.md) |
 | Stemz: remover vocal audio pro | Music | [Open](../apps/stemz-remover-vocal-audio-pro-1596495598.md) |
 | Zigazoo | Social Networking | [Open](../apps/zigazoo-1506092240.md) |
-| Solvo: AI Homework Helper | Education | [Open](../apps/solvo-ai-homework-helper-6447069698.md) |
 | The Philadelphia Inquirer | News | [Open](../apps/the-philadelphia-inquirer-577251728.md) |
 | FlickReels: Short Drama Series | Entertainment | [Open](../apps/flickreels-short-drama-series-6514312894.md) |
 | Peanut: Find Mom Friends | Lifestyle | [Open](../apps/peanut-find-mom-friends-1178656034.md) |
@@ -987,7 +980,6 @@ Free trials can make a paid subscription feel easier to start. They are especial
 | FlareFlow | Entertainment | [Open](../apps/flareflow-6744237126.md) |
 | QR, Barcode Scanner for iPhone | Utilities | [Open](../apps/qr-barcode-scanner-for-iphone-1322234579.md) |
 | xScan : Document Scanner App | Business | [Open](../apps/xscan-document-scanner-app-1496800347.md) |
-| Plantum - AI Plant Identifier | Education | [Open](../apps/plantum-ai-plant-identifier-1476047194.md) |
 | HeartFit - Heart Rate Monitor | Lifestyle | [Open](../apps/heartfit-heart-rate-monitor-6443872496.md) |
 | Authenticator App © | Productivity | [Open](../apps/authenticator-app-1662071074.md) |
 | Crayola Scribble Scrubbie Pets | Education | [Open](../apps/crayola-scribble-scrubbie-pets-1475682282.md) |
@@ -1220,7 +1212,6 @@ Free trials can make a paid subscription feel easier to start. They are especial
 | UNSCRIPTED Photography Poses | Photo & Video | [Open](../apps/unscripted-photography-poses-1438843099.md) |
 | Shaadi.com Matrimony App | Social Networking | [Open](../apps/shaadi-com-matrimony-app-480093204.md) |
 | CoComelon: Learn ABCs and 123s | Education | [Open](../apps/cocomelon-learn-abcs-and-123s-6498924680.md) |
-| InPulse - Heart Rate Monitor | Health & Fitness | [Open](../apps/inpulse-heart-rate-monitor-1489944782.md) |
 | Audio Editor - Music editor | Music | [Open](../apps/audio-editor-music-editor-1493256837.md) |
 | Numberblocks World | Education | [Open](../apps/numberblocks-world-1520827387.md) |
 | MWH: Pilates Sculpt Strength | Health & Fitness | [Open](../apps/mwh-pilates-sculpt-strength-1488181674.md) |
@@ -1324,7 +1315,6 @@ Free trials can make a paid subscription feel easier to start. They are especial
 | CoinSnap: Coin Identifier | Reference | [Open](../apps/coinsnap-coin-identifier-1634551626.md) |
 | Muscle Booster Workout Tracker | Health & Fitness | [Open](../apps/muscle-booster-workout-tracker-1446447749.md) |
 | Drama Pops - Reel Shorts TV | Entertainment | [Open](../apps/drama-pops-reel-shorts-tv-6503891345.md) |
-| Milestone - Book Summaries | Education | [Open](../apps/milestone-book-summaries-6479528346.md) |
 | Kids Videos, Educational Games | Education | [Open](../apps/kids-videos-educational-games-1537964112.md) |
 | Camera Math Solver - UpStudy | Education | [Open](../apps/camera-math-solver-upstudy-1532857459.md) |
 | Dance AI - Video Generator | Photo & Video | [Open](../apps/dance-ai-video-generator-6758041184.md) |
@@ -1537,7 +1527,6 @@ Free trials can make a paid subscription feel easier to start. They are especial
 | RISE: Sleep Tracker | Health & Fitness | [Open](../apps/rise-sleep-tracker-1453884781.md) |
 | Pixel Color: Paint by Number | Entertainment | [Open](../apps/pixel-color-paint-by-number-1436858922.md) |
 | Tencent Video | Entertainment | [Open](../apps/tencent-video-1492898204.md) |
-| AI Photo Generator: ARTA | Photo & Video | [Open](../apps/ai-photo-generator-arta-1642969698.md) |
 | Cast Web Videos to TV - iWebTV | Photo & Video | [Open](../apps/cast-web-videos-to-tv-iwebtv-999462129.md) |
 | IMAIOS e-Anatomy | Medical | [Open](../apps/imaios-e-anatomy-334876403.md) |
 | MapXplorer: GPS Navigation | Navigation | [Open](../apps/mapxplorer-gps-navigation-6463052823.md) |
@@ -1547,7 +1536,6 @@ Free trials can make a paid subscription feel easier to start. They are especial
 | AR Translator: Translate Photo | Reference | [Open](../apps/ar-translator-translate-photo-1465903782.md) |
 | Monster Math 2: Kids Math Game | Education | [Open](../apps/monster-math-2-kids-math-game-1025450732.md) |
 | NOAA: Weather Radar & Forecast | Weather | [Open](../apps/noaa-weather-radar-and-forecast-6503937276.md) |
-| Plant Guru - Plant Care Guide | Education | [Open](../apps/plant-guru-plant-care-guide-6469519481.md) |
 | Star Walk 2 Plus: Live Sky Map | Education | [Open](../apps/star-walk-2-plus-live-sky-map-1112481571.md) |
 | BuckScore | Sports | [Open](../apps/buckscore-1423128708.md) |
 | Cancel Subscriptions & Refund | Finance | [Open](../apps/cancel-subscriptions-and-refund-6479920412.md) |
@@ -1621,7 +1609,6 @@ Free trials can make a paid subscription feel easier to start. They are especial
 | Daily Yoga: Fitness & Wellness | Health & Fitness | [Open](../apps/daily-yoga-fitness-and-wellness-545849922.md) |
 | Anatomy 3D Atlas | Medical | [Open](../apps/anatomy-3d-atlas-1034069206.md) |
 | Miracast ™ﾠ | Photo & Video | [Open](../apps/miracast-6471735942.md) |
-| Themify - Widget & Icon Themes | Graphics & Design | [Open](../apps/themify-widget-and-icon-themes-1534126062.md) |
 | FancyNovel-eBooks&Webstories | Reference | [Open](../apps/fancynovel-ebooks-and-webstories-6444688314.md) |
 | GoMining: BTC Mining & Finance | Finance | [Open](../apps/gomining-btc-mining-and-finance-1622100275.md) |
 | Nota Ringtones | Music | [Open](../apps/nota-ringtones-6698645894.md) |

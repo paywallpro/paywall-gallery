@@ -46,7 +46,6 @@ Productivity apps often convert users by selling time savings, professional outp
 | VPN 360: Super Fast VPN Proxy | $32.40K | Free Trial - Soft Paywall | [Open](../apps/vpn-360-super-fast-vpn-proxy-1193154948.md) |
 | HyNote: AI Note Taker, Summary | $31.04K | Free Trial - Soft Paywall | [Open](../apps/hynote-ai-note-taker-summary-6478655348.md) |
 | TOR Browser: OrNET Onion + VPN | $30.31K | Free Trial - Soft Paywall | [Open](../apps/tor-browser-ornet-onion-vpn-1177964608.md) |
-| ChatOn AI - Chat Bot Assistant | $30.25K | Free Trial - Soft Paywall | [Open](../apps/chaton-ai-chat-bot-assistant-1661308505.md) |
 | Chat AI - Ask Anything | $27.94K | Free Trial - Soft Paywall | [Open](../apps/chat-ai-ask-anything-1660877567.md) |
 | Expert Cleaner - Clean Storage | $26.99K | Free Trial - Soft Paywall | [Open](../apps/expert-cleaner-clean-storage-6702024252.md) |
 | Poe – Fast AI Chat | $26.74K | No Free Trial - Soft Paywall | [Open](../apps/poe-fast-ai-chat-1640745955.md) |

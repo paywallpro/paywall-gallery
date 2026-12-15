@@ -96,7 +96,6 @@ Education apps use subscription paywalls to communicate value and convert users 
 | Clever: Brain Training Games | $34.66K | Free Trial - Soft Paywall | [Open](../apps/clever-brain-training-games-1599756543.md) |
 | Kinedu: Baby Development | $33.53K | Free Trial - Soft Paywall, No Free Trial - Soft Paywall | [Open](../apps/kinedu-baby-development-741277284.md) |
 | LogicLike: Kids Learning Games | $32.97K | Free Trial - Soft Paywall | [Open](../apps/logiclike-kids-learning-games-1565113819.md) |
-| BrainGain - Brain Training | $32.04K | Free Trial - Soft Paywall | [Open](../apps/braingain-brain-training-6475691697.md) |
 | Quiz AI: Homework Helper | $32.02K | Free Trial - Soft Paywall | [Open](../apps/quiz-ai-homework-helper-6479678271.md) |
 | Nerd AI - Math Problem Solver | $31.61K | Free Trial - Soft Paywall | [Open](../apps/nerd-ai-math-problem-solver-6449704549.md) |
 | ABCya Games: Kids Learning App | $30.75K | No Free Trial - Soft Paywall | [Open](../apps/abcya-games-kids-learning-app-1079974015.md) |
@@ -124,7 +123,6 @@ Education apps use subscription paywalls to communicate value and convert users 
 | Todli: Drawing Games for Kids | $20.70K | Free Trial - Soft Paywall | [Open](../apps/todli-drawing-games-for-kids-908698556.md) |
 | Splash Math: K-5 Learning app | $20.67K | Free Trial - Soft Paywall, No Free Trial - Soft Paywall | [Open](../apps/splash-math-k-5-learning-app-463471155.md) |
 | Voice Dream - Natural Reader | $20.67K | Free Trial - Soft Paywall | [Open](../apps/voice-dream-natural-reader-496177674.md) |
-| Solvo: AI Homework Helper | $19.50K | Free Trial - Soft Paywall | [Open](../apps/solvo-ai-homework-helper-6447069698.md) |
 | Kids Learning Games: Toddlers | $19.11K | Free Trial - Soft Paywall | [Open](../apps/kids-learning-games-toddlers-1475467785.md) |
 | SpanishDictionary.com Learning | $18.78K | Free Trial - Soft Paywall | [Open](../apps/spanishdictionary-com-learning-332510494.md) |
 | Kodable Basics | $18.62K | No Free Trial - Soft Paywall | [Open](../apps/kodable-basics-577673067.md) |
@@ -165,7 +163,6 @@ Education apps use subscription paywalls to communicate value and convert users 
 | Learn to Read - Reading.com | $12.67K | Free Trial - Soft Paywall | [Open](../apps/learn-to-read-reading-com-1534938305.md) |
 | Planto: Plant Identifier | $12.16K | Free Trial - Soft Paywall | [Open](../apps/planto-plant-identifier-1531728753.md) |
 | Falou - Fast language learning | $11.98K | No Free Trial - Soft Paywall | [Open](../apps/falou-fast-language-learning-1460579936.md) |
-| Plantum - AI Plant Identifier | $11.73K | Free Trial - Soft Paywall, No Free Trial - Soft Paywall | [Open](../apps/plantum-ai-plant-identifier-1476047194.md) |
 | Crayola Scribble Scrubbie Pets | $11.67K | No Free Trial - Soft Paywall | [Open](../apps/crayola-scribble-scrubbie-pets-1475682282.md) |
 | Toddler Games for 2+ Year Olds | $11.57K | Free Trial - Soft Paywall, No Free Trial - Soft Paywall | [Open](../apps/toddler-games-for-2-year-olds-1347045754.md) |
 | Pinksy: Drawing Games for Kids | $11.45K | Free Trial - Soft Paywall, No Free Trial - Soft Paywall | [Open](../apps/pinksy-drawing-games-for-kids-1260895318.md) |
@@ -217,7 +214,6 @@ Education apps use subscription paywalls to communicate value and convert users 
 | Bug Identifier: AI Insect id | $5.78K | Free Trial - Soft Paywall | [Open](../apps/bug-identifier-ai-insect-id-1588031278.md) |
 | Kids Car Games: Police Car Fun | $5.74K | No Free Trial - Soft Paywall | [Open](../apps/kids-car-games-police-car-fun-1442848046.md) |
 | Plant Identifier, Care: Planty | $5.71K | Free Trial - Soft Paywall | [Open](../apps/plant-identifier-care-planty-1603599822.md) |
-| Milestone - Book Summaries | $5.67K | Free Trial - Soft Paywall, No Free Trial - Soft Paywall | [Open](../apps/milestone-book-summaries-6479528346.md) |
 | Kids Videos, Educational Games | $5.65K | Free Trial - Soft Paywall | [Open](../apps/kids-videos-educational-games-1537964112.md) |
 | Camera Math Solver - UpStudy | $5.65K | Free Trial - Soft Paywall | [Open](../apps/camera-math-solver-upstudy-1532857459.md) |
 | Second Grade Learning Games | $5.56K | Free Trial - Soft Paywall | [Open](../apps/second-grade-learning-games-603712499.md) |
@@ -250,7 +246,6 @@ Education apps use subscription paywalls to communicate value and convert users 
 | Speak English with Loora AI | $3.53K | No Free Trial - Soft Paywall | [Open](../apps/speak-english-with-loora-ai-1552708303.md) |
 | Hopster: ABC Games for Kids | $3.44K | Free Trial - Soft Paywall | [Open](../apps/hopster-abc-games-for-kids-689165391.md) |
 | Monster Math 2: Kids Math Game | $3.44K | Free Trial - Soft Paywall | [Open](../apps/monster-math-2-kids-math-game-1025450732.md) |
-| Plant Guru - Plant Care Guide | $3.43K | Free Trial - Soft Paywall | [Open](../apps/plant-guru-plant-care-guide-6469519481.md) |
 | Star Walk 2 Plus: Live Sky Map | $3.40K | No Free Trial - Soft Paywall | [Open](../apps/star-walk-2-plus-live-sky-map-1112481571.md) |
 | Baby Phone Game for Toddlers | $3.32K | Free Trial - Soft Paywall, No Free Trial - Soft Paywall | [Open](../apps/baby-phone-game-for-toddlers-1625077286.md) |
 | Learning games for Kid&Toddler | $3.26K | Free Trial - Soft Paywall | [Open](../apps/learning-games-for-kid-and-toddler-1567954947.md) |

@@ -19,7 +19,6 @@ Reference apps use subscription paywalls to communicate value and convert users 
 | Translate Now - AI Translator | $23.64K | Free Trial - Soft Paywall | [Open](../apps/translate-now-ai-translator-1348028646.md) |
 | Night Sky | $23.28K | No Free Trial - Soft Paywall | [Open](../apps/night-sky-475772902.md) |
 | Voice Translator: AI Translate | $21.94K | Free Trial - Hard Paywall | [Open](../apps/voice-translator-ai-translate-1036725690.md) |
-| Coin ID: Coin Value Identifier | $19.56K | No Free Trial - Soft Paywall, Free Trial - Soft Paywall | [Open](../apps/coin-id-coin-value-identifier-1665672552.md) |
 | MyHeritage: Family Tree & DNA | $17.63K | Free Trial - Soft Paywall, No Free Trial - Soft Paywall | [Open](../apps/myheritage-family-tree-and-dna-477971748.md) |
 | Muslim Pro: Quran & Athan | $14.08K | Free Trial - Soft Paywall | [Open](../apps/muslim-pro-quran-and-athan-388389451.md) |
 | #Bible - Verse of the Day | $13.40K | Free Trial - Soft Paywall, No Free Trial - Soft Paywall | [Open](../apps/bible-verse-of-the-day-1255711035.md) |
