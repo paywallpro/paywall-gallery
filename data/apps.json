@@ -1316,34 +1316,6 @@
     "added_at": "2026-06-12"
   },
   {
-    "app_id": 588013838,
-    "app_name": "VSCO: Photo & Video Editor",
-    "slug": "vsco-photo-and-video-editor",
-    "developer": "Visual Supply Company",
-    "category": "Photo & Video",
-    "mrr_usd": 378776,
-    "category_rank": 13,
-    "current_version": "456.0.0",
-    "version_release_date": "2026-02-01",
-    "versions_count": 6,
-    "onboarding_count": 6,
-    "walkthrough_count": 8,
-    "paywall_type": "Free Trial - Soft Paywall",
-    "pricing": "2 offer sets across month, year",
-    "pricing_group_count": 2,
-    "markdown_path": "apps/vsco-photo-and-video-editor-588013838.md",
-    "paywall_image": "screenshots/vsco-photo-and-video-editor-588013838/cover.webp",
-    "featured_image": "screenshots/vsco-photo-and-video-editor-588013838/cover.webp",
-    "screenshot_images": [
-      "screenshots/vsco-photo-and-video-editor-588013838/paywall-monthly-12-99.webp",
-      "screenshots/vsco-photo-and-video-editor-588013838/paywall-screen-3.webp"
-    ],
-    "paywallpro_url": "https://www.paywallpro.app/apps/VSCO:-Photo-&-Video-Editor-us?id=109&utm_source=github&utm_medium=open_dataset&utm_campaign=paywall_gallery",
-    "full_gallery_url": "https://www.paywallpro.app/apps/VSCO:-Photo-&-Video-Editor-us?id=109&utm_source=github&utm_medium=open_dataset&utm_campaign=paywall_gallery",
-    "last_generated_at": "2026-12-02",
-    "added_at": "2026-06-12"
-  },
-  {
     "app_id": 1169136078,
     "app_name": "Huckleberry: Baby Tracker",
     "slug": "huckleberry-baby-tracker",

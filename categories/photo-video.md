@@ -12,7 +12,6 @@ Photo and video apps often rely on creative control, premium features, editing c
 | Lightroom Photo Editor & Video | $1.01M | Free Trial - Soft Paywall | [Open](../apps/lightroom-photo-editor-and-video-878783582.md) |
 | Retake AI Face & Selfie Editor | $506.20K | Free Trial - Soft Paywall | [Open](../apps/retake-ai-face-and-selfie-editor-6466298983.md) |
 | Snapchat | $495.34K | No Free Trial - Soft Paywall | [Open](../apps/snapchat-447188370.md) |
-| VSCO: Photo & Video Editor | $378.78K | Free Trial - Soft Paywall | [Open](../apps/vsco-photo-and-video-editor-588013838.md) |
 | GoPro Quik | $301.04K | No Free Trial - Soft Paywall | [Open](../apps/gopro-quik-561350520.md) |
 | PicCollage: Magic Photo Editor | $260.58K | Free Trial - Soft Paywall | [Open](../apps/piccollage-magic-photo-editor-448639966.md) |
 | CapCut: Photo & Video Editor | $239.84K | Free Trial - Soft Paywall | [Open](../apps/capcut-photo-and-video-editor-1500855883.md) |

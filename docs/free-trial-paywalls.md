@@ -66,7 +66,6 @@ Free trials can make a paid subscription feel easier to start. They are especial
 | Finch: Self-Care Pet | Health & Fitness | [Open](../apps/finch-self-care-pet-1528595748.md) |
 | TP-Link Tapo | Lifestyle | [Open](../apps/tp-link-tapo-1472718009.md) |
 | ReciMe: Recipes & Meal Planner | Food & Drink | [Open](../apps/recime-recipes-and-meal-planner-1593779280.md) |
-| VSCO: Photo & Video Editor | Photo & Video | [Open](../apps/vsco-photo-and-video-editor-588013838.md) |
 | Huckleberry: Baby Tracker | Medical | [Open](../apps/huckleberry-baby-tracker-1169136078.md) |
 | Blinkist: Book Summaries Daily | Education | [Open](../apps/blinkist-book-summaries-daily-568839295.md) |
 | Flightradar24 \| Flight Tracker | Travel | [Open](../apps/flightradar24-flight-tracker-382233851.md) |

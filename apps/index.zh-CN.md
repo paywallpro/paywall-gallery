@@ -2,7 +2,7 @@
 
 语言版本：[English](index.md) | [简体中文](index.zh-CN.md)
 
-App 总数：1797
+App 总数：1796
 
 这个索引列出 Open Paywall Gallery 中的全部公开 App 页面。README 只展示前 20 个代表性 App，避免首页过长影响浏览和传播。
 
@@ -55,7 +55,6 @@ App 总数：1797
 | Finch: Self-Care Pet | Health & Fitness | $398.93K | Free Trial - Soft Paywall | 2 offer sets across month, year | 35 | 13 | [打开](finch-self-care-pet-1528595748.md) | <a href="https://www.paywallpro.app/apps/Finch:-Self-Care-Pet-us?id=225&utm_source=github&utm_medium=open_dataset&utm_campaign=paywall_gallery" target="_blank" rel="noopener noreferrer">PaywallPro</a> |
 | TP-Link Tapo | Lifestyle | $397.31K | No Free Trial - Soft Paywall | 1 offer set across month, year | 6 | 8 | [打开](tp-link-tapo-1472718009.md) | <a href="https://www.paywallpro.app/apps/TP-Link-Tapo-us?id=5786&utm_source=github&utm_medium=open_dataset&utm_campaign=paywall_gallery" target="_blank" rel="noopener noreferrer">PaywallPro</a> |
 | ReciMe: Recipes & Meal Planner | Food & Drink | $383.01K | Free Trial - Soft Paywall, No Free Trial - Soft Paywall | 2 offer sets across month, year, one-time purchase | 2 | 0 | [打开](recime-recipes-and-meal-planner-1593779280.md) | <a href="https://www.paywallpro.app/apps/ReciMe:-Recipes-&-Meal-Planner-us?id=402997&utm_source=github&utm_medium=open_dataset&utm_campaign=paywall_gallery" target="_blank" rel="noopener noreferrer">PaywallPro</a> |
-| VSCO: Photo & Video Editor | Photo & Video | $378.78K | Free Trial - Soft Paywall | 2 offer sets across month, year | 6 | 8 | [打开](vsco-photo-and-video-editor-588013838.md) | <a href="https://www.paywallpro.app/apps/VSCO:-Photo-&-Video-Editor-us?id=109&utm_source=github&utm_medium=open_dataset&utm_campaign=paywall_gallery" target="_blank" rel="noopener noreferrer">PaywallPro</a> |
 | Huckleberry: Baby Tracker | Medical | $377.92K | No Free Trial - Soft Paywall | 2 offer sets across month, year | 23 | 8 | [打开](huckleberry-baby-tracker-1169136078.md) | <a href="https://www.paywallpro.app/apps/Huckleberry:-Baby-Tracker-us?id=305&utm_source=github&utm_medium=open_dataset&utm_campaign=paywall_gallery" target="_blank" rel="noopener noreferrer">PaywallPro</a> |
 | Blinkist: Book Summaries Daily | Education | $370.73K | No Free Trial - Soft Paywall, Free Trial - Soft Paywall | 3 offer sets across year | 10 | 6 | [打开](blinkist-book-summaries-daily-568839295.md) | <a href="https://www.paywallpro.app/apps/Blinkist:-Book-Summaries-Daily-us?id=221&utm_source=github&utm_medium=open_dataset&utm_campaign=paywall_gallery" target="_blank" rel="noopener noreferrer">PaywallPro</a> |
 | Flightradar24 \| Flight Tracker | Travel | $350.32K | No Free Trial - Soft Paywall, Free Trial - Soft Paywall | 3 offer sets across year, quarter | 0 | 9 | [打开](flightradar24-flight-tracker-382233851.md) | <a href="https://www.paywallpro.app/apps/Flightradar24-%7C-Flight-Tracker-us?id=194&utm_source=github&utm_medium=open_dataset&utm_campaign=paywall_gallery" target="_blank" rel="noopener noreferrer">PaywallPro</a> |
