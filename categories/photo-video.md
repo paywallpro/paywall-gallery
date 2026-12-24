@@ -192,6 +192,7 @@ Photo and video apps often rely on creative control, premium features, editing c
 | TouchRetouch | $2.04K | Free Trial - Soft Paywall | [Open](../apps/touchretouch-373311252.md) |
 | Smartist: Art Preview on Wall | $1.98K | Free Trial - Soft Paywall | [Open](../apps/smartist-art-preview-on-wall-1505234753.md) |
 | Stop Motion Studio | $1.96K | No Free Trial - Soft Paywall | [Open](../apps/stop-motion-studio-441651297.md) |
+| 6Sense AI | $1.89K | Free Trial - Soft Paywall | [Open](../apps/6sense-ai-6473705235.md) |
 
 ## What to study
 

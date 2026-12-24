@@ -36,7 +36,7 @@ Free trials can make a paid subscription feel easier to start. They are especial
 | Yubo: Chat Meet & Make Friends | Social Networking | [Open](../apps/yubo-chat-meet-and-make-friends-1038653883.md) |
 | Paramount+ | Entertainment | [Open](../apps/paramount-530168168.md) |
 | PURE: Open-Minded Dating App | Lifestyle | [Open](../apps/pure-open-minded-dating-app-690661663.md) |
-| Suno - AI Songs, Music, Lyrics | Music | [Open](../apps/suno-ai-songs-music-lyrics-6480136315.md) |
+| Suno - AI Songs & Music Maker | Music | [Open](../apps/suno-ai-songs-and-music-maker-6480136315.md) |
 | Text Me - Phone Call + Texting | Social Networking | [Open](../apps/text-me-phone-call-texting-514485964.md) |
 | Fambase: Live & Group Chat | Utilities | [Open](../apps/fambase-live-and-group-chat-1580059320.md) |
 | ClassDojo | Education | [Open](../apps/classdojo-552602056.md) |
@@ -1776,7 +1776,57 @@ Free trials can make a paid subscription feel easier to start. They are especial
 | AI Interior Design - Interio | Graphics & Design | [Open](../apps/ai-interior-design-interio-6502518332.md) |
 | Tennis Channel | Sports | [Open](../apps/tennis-channel-651092377.md) |
 | Widgetable: BFF on Your Screen | Social Networking | [Open](../apps/widgetable-bff-on-your-screen-1641107226.md) |
+| 6Sense AI | Photo & Video | [Open](../apps/6sense-ai-6473705235.md) |
+| Structured: Daily Planner Todo | Productivity | [Open](../apps/structured-daily-planner-todo-1499198946.md) |
+| iRad Xrays | Medical | [Open](../apps/irad-xrays-379320107.md) |
+| ReadingIQ | Education | [Open](../apps/readingiq-1423345636.md) |
+| DramaBite-Short Dramas & TV | Entertainment | [Open](../apps/dramabite-short-dramas-and-tv-6468977935.md) |
+| Dream Mate: AI Roleplay Chat | Lifestyle | [Open](../apps/dream-mate-ai-roleplay-chat-6739350749.md) |
+| Deep Cleaner - Phone Cleaning | Productivity | [Open](../apps/deep-cleaner-phone-cleaning-6742405001.md) |
+| iTranslate Voice | Reference | [Open](../apps/itranslate-voice-522626820.md) |
+| Tappytoon Comics & Novels | Books | [Open](../apps/tappytoon-comics-and-novels-985615352.md) |
+| Kids Coloring Games & Drawing | Education | [Open](../apps/kids-coloring-games-and-drawing-6701986471.md) |
+| Preschool / Kindergarten Games | Education | [Open](../apps/preschool-kindergarten-games-1014434338.md) |
+| Voice Translator: Translate AI | Productivity | [Open](../apps/voice-translator-translate-ai-1526102742.md) |
+| Fast Cleaner - Clean Storage ! | Utilities | [Open](../apps/fast-cleaner-clean-storage-1630121930.md) |
+| Dreamerland - AI Art & Video | Graphics & Design | [Open](../apps/dreamerland-ai-art-and-video-1666011539.md) |
+| Boston Herald E-Edition | News | [Open](../apps/boston-herald-e-edition-543969326.md) |
+| Luvly: Face Yoga Exercises | Health & Fitness | [Open](../apps/luvly-face-yoga-exercises-1490238689.md) |
+| MoboReader: Novels & Books | Books | [Open](../apps/moboreader-novels-and-books-1291247971.md) |
+| Wellance – AI Health & Balance | Lifestyle | [Open](../apps/wellance-ai-health-and-balance-6737612921.md) |
+| Prank App, Voice Changer | Entertainment | [Open](../apps/prank-app-voice-changer-1643675483.md) |
+| Cointo-Recognition&collection | Reference | [Open](../apps/cointo-recognition-and-collection-6745925447.md) |
+| Calo: AI Food Calorie Counter | Health & Fitness | [Open](../apps/calo-ai-food-calorie-counter-6447434453.md) |
+| Burger Cooking Games for Kids | Education | [Open](../apps/burger-cooking-games-for-kids-6444603938.md) |
+| Pinkfong Dino World: Kids Game | Education | [Open](../apps/pinkfong-dino-world-kids-game-990568268.md) |
+| Soul Insight - AI Face Aging | Entertainment | [Open](../apps/soul-insight-ai-face-aging-6737684983.md) |
+| Verses - Bible Memory | Reference | [Open](../apps/verses-bible-memory-939461663.md) |
+| Altimeter GPS & Barometer | Navigation | [Open](../apps/altimeter-gps-and-barometer-572227849.md) |
+| ForeFlight Mobile EFB | Weather | [Open](../apps/foreflight-mobile-efb-333252638.md) |
+| MUBI: Stream Great Cinema | Entertainment | [Open](../apps/mubi-stream-great-cinema-626148774.md) |
+| Golfboy:Launch Monitor | Sports | [Open](../apps/golfboy-launch-monitor-1552366622.md) |
+| Noor Play | Entertainment | [Open](../apps/noor-play-1313256232.md) |
+| V Keyboard - DIY Themes, Fonts | Utilities | [Open](../apps/v-keyboard-diy-themes-fonts-6444097535.md) |
+| VT VAST Snowmobile Trails | Navigation | [Open](../apps/vt-vast-snowmobile-trails-6468839504.md) |
+| AI Cleaner: Clean Up Storage+ | Utilities | [Open](../apps/ai-cleaner-clean-up-storage-1641040766.md) |
+| Scan Hero: PDF Scanner | Business | [Open](../apps/scan-hero-pdf-scanner-1017261655.md) |
+| CharmXP: AI Charisma Coach | Education | [Open](../apps/charmxp-ai-charisma-coach-6745228181.md) |
+| Universal TV Remote™ Control | Utilities | [Open](../apps/universal-tv-remote-control-6553976921.md) |
+| Familonet: GPS Find My Phone | Social Networking | [Open](../apps/familonet-gps-find-my-phone-638696816.md) |
+| Endless Numbers | Education | [Open](../apps/endless-numbers-804360921.md) |
+| The Plain Dealer | News | [Open](../apps/the-plain-dealer-457556777.md) |
+| Authenticator App ™ | Utilities | [Open](../apps/authenticator-app-6443508147.md) |
+| MarcoPolo World School | Education | [Open](../apps/marcopolo-world-school-1193662404.md) |
+| .SAFE | Utilities | [Open](../apps/safe-6747433325.md) |
 | Balance: Meditation & Sleep | Health & Fitness | [Open](../apps/balance-meditation-and-sleep-1361356590.md) |
+| WeRise App | Health & Fitness | [Open](../apps/werise-app-6474153357.md) |
+| LeReader- Navigate New Tales | Books | [Open](../apps/lereader-navigate-new-tales-1564066347.md) |
+| 94FEETOFGAME Basketball Drills | Sports | [Open](../apps/94feetofgame-basketball-drills-1475428449.md) |
+| Heart Beat: Heart Rate Monitor | Health & Fitness | [Open](../apps/heart-beat-heart-rate-monitor-6744920106.md) |
+| Logo Maker - AI Art Design | Graphics & Design | [Open](../apps/logo-maker-ai-art-design-6745779947.md) |
+| Death Clock: The Life Lab | Health & Fitness | [Open](../apps/death-clock-the-life-lab-6499554412.md) |
+| Discover Streaming Originals | Entertainment | [Open](../apps/discover-streaming-originals-6465524430.md) |
+| ShotShort-Dramas&Shorts | Entertainment | [Open](../apps/shotshort-dramas-and-shorts-6472757546.md) |
 | QUITTR - Break Free Now | Health & Fitness | [Open](../apps/quittr-break-free-now-6532588521.md) |
 | HuntStand: GPS Maps & Tools | Sports | [Open](../apps/huntstand-gps-maps-and-tools-778772892.md) |
 | Pillow: Sleep Tracker | Health & Fitness | [Open](../apps/pillow-sleep-tracker-878691772.md) |

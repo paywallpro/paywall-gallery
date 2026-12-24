@@ -150,6 +150,9 @@ Productivity apps often convert users by selling time savings, professional outp
 | Planner Pro - Daily Planner | $2.16K | Free Trial - Soft Paywall | [Open](../apps/planner-pro-daily-planner-571588936.md) |
 | Notability: AI Notes & Study | $2.07K | No Free Trial - Soft Paywall | [Open](../apps/notability-ai-notes-and-study-360593530.md) |
 | Dashlane Password Manager | $2.02K | No Free Trial - Soft Paywall | [Open](../apps/dashlane-password-manager-517914548.md) |
+| Structured: Daily Planner Todo | $1.89K | Free Trial - Soft Paywall | [Open](../apps/structured-daily-planner-todo-1499198946.md) |
+| Deep Cleaner - Phone Cleaning | $1.87K | Free Trial - Soft Paywall | [Open](../apps/deep-cleaner-phone-cleaning-6742405001.md) |
+| Voice Translator: Translate AI | $1.86K | Free Trial - Soft Paywall | [Open](../apps/voice-translator-translate-ai-1526102742.md) |
 
 ## What to study
 

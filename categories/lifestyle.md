@@ -115,6 +115,8 @@ Lifestyle apps often convert by selling better outcomes, personalization, confid
 | BlackVue | $2.14K | Free Trial - Soft Paywall | [Open](../apps/blackvue-1049209637.md) |
 | No Contact Tracker & Move On | $2.06K | No Free Trial - Soft Paywall | [Open](../apps/no-contact-tracker-and-move-on-6742336248.md) |
 | Achat India: Chat & AI Notes | $1.97K | Currency Paywall | [Open](../apps/achat-india-chat-and-ai-notes-6746786999.md) |
+| Dream Mate: AI Roleplay Chat | $1.88K | No Free Trial - Soft Paywall, Currency Paywall | [Open](../apps/dream-mate-ai-roleplay-chat-6739350749.md) |
+| Wellance – AI Health & Balance | $1.85K | Free Trial - Soft Paywall | [Open](../apps/wellance-ai-health-and-balance-6737612921.md) |
 
 ## What to study
 

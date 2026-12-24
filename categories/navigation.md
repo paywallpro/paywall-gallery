@@ -26,6 +26,8 @@ Navigation apps use subscription paywalls to communicate value and convert users
 | Spartan Forge: Hunt | $2.02K | Free Trial - Soft Paywall | [Open](../apps/spartan-forge-hunt-1562873100.md) |
 | PRO CHARTS - Marine Navigation | $1.95K | Free Trial - Soft Paywall | [Open](../apps/pro-charts-marine-navigation-451093694.md) |
 | PlaceMaker Route Planner | $1.94K | No Free Trial - Soft Paywall | [Open](../apps/placemaker-route-planner-951375734.md) |
+| Altimeter GPS & Barometer | $1.80K | Free Trial - Soft Paywall | [Open](../apps/altimeter-gps-and-barometer-572227849.md) |
+| VT VAST Snowmobile Trails | $1.78K | No Free Trial - Soft Paywall | [Open](../apps/vt-vast-snowmobile-trails-6468839504.md) |
 
 ## What to study
 

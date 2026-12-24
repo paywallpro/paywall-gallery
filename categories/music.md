@@ -9,7 +9,7 @@ Music apps often convert by selling ad-free listening, offline access, better pl
 | App | Estimated MRR | Pattern | Page |
 |---|---:|---|---|
 | TIDAL Music: HiFi Sound | $1.03M | Free Trial - Soft Paywall | [Open](../apps/tidal-music-hifi-sound-913943275.md) |
-| Suno - AI Songs, Music, Lyrics | $743.32K | No Free Trial - Soft Paywall | [Open](../apps/suno-ai-songs-music-lyrics-6480136315.md) |
+| Suno - AI Songs & Music Maker | $743.32K | No Free Trial - Soft Paywall | [Open](../apps/suno-ai-songs-and-music-maker-6480136315.md) |
 | YouTube Music | $576.01K | No Free Trial - Soft Paywall, Free Trial - Soft Paywall | [Open](../apps/youtube-music-1017492454.md) |
 | SiriusXM: Music, Sports & News | $525.95K | Free Trial - Soft Paywall | [Open](../apps/siriusxm-music-sports-and-news-317951436.md) |
 | iHeart: Radio, Music, Podcasts | $408.71K | Free Trial - Soft Paywall | [Open](../apps/iheart-radio-music-podcasts-290638154.md) |

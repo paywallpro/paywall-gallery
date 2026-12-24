@@ -33,6 +33,9 @@ Books apps use subscription paywalls to communicate value and convert users into
 | Novelmark-Romance Books | $2.15K | No Free Trial - Soft Paywall | [Open](../apps/novelmark-romance-books-6670785064.md) |
 | Fantales | $1.92K | Currency Paywall | [Open](../apps/fantales-6746925273.md) |
 | Doodle Goods: Coloring Book | $1.92K | Free Trial - Soft Paywall | [Open](../apps/doodle-goods-coloring-book-6748796378.md) |
+| Tappytoon Comics & Novels | $1.87K | Currency Paywall, No Free Trial - Soft Paywall | [Open](../apps/tappytoon-comics-and-novels-985615352.md) |
+| MoboReader: Novels & Books | $1.85K | No Free Trial - Soft Paywall | [Open](../apps/moboreader-novels-and-books-1291247971.md) |
+| LeReader- Navigate New Tales | $1.73K | No Free Trial - Soft Paywall | [Open](../apps/lereader-navigate-new-tales-1564066347.md) |
 
 ## What to study
 

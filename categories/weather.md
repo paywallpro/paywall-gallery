@@ -19,6 +19,7 @@ Weather apps use subscription paywalls to communicate value and convert users in
 | OpenSnow | $2.35K | No Free Trial - Soft Paywall | [Open](../apps/opensnow-780890907.md) |
 | NOAA Marine Weather & Forecast | $2.35K | Free Trial - Soft Paywall | [Open](../apps/noaa-marine-weather-and-forecast-1246091778.md) |
 | Snow-Forecast: Ski Weather | $1.95K | No Free Trial - Soft Paywall | [Open](../apps/snow-forecast-ski-weather-418032026.md) |
+| ForeFlight Mobile EFB | $1.80K | No Free Trial - Soft Paywall | [Open](../apps/foreflight-mobile-efb-333252638.md) |
 
 ## What to study
 

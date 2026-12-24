@@ -6,7 +6,7 @@ category: "Medical"
 paywall_type: "No Free Trial - Soft Paywall"
 pricing_model: "2 offer sets across month, year"
 mrr: "$377.92K"
-rating: 4.92
+rating: 4.93
 versions_count: 5
 offers:
   - period: "month"
@@ -86,7 +86,7 @@ This pattern is useful for studying how the app presents subscription value, red
 
 | Metric | Value |
 |---|---:|
-| App Store rating | 4.92 |
+| App Store rating | 4.93 |
 | Category rank | #7 |
 | Estimated MRR | $377.92K |
 | Avg daily revenue | $25.86K |

@@ -67,6 +67,8 @@ News apps use subscription paywalls to communicate value and convert users into 
 | New Scientist | $2.73K | Free Trial - Soft Paywall | [Open](../apps/new-scientist-671845403.md) |
 | Haaretz - Israel News | $2.38K | No Free Trial - Soft Paywall | [Open](../apps/haaretz-israel-news-504537897.md) |
 | St. Louis Post-Dispatch | $2.27K | No Free Trial - Soft Paywall | [Open](../apps/st-louis-post-dispatch-398032168.md) |
+| Boston Herald E-Edition | $1.86K | No Free Trial - Soft Paywall | [Open](../apps/boston-herald-e-edition-543969326.md) |
+| The Plain Dealer | $1.76K | No Free Trial - Soft Paywall | [Open](../apps/the-plain-dealer-457556777.md) |
 
 ## What to study
 

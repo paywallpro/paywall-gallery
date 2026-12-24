@@ -59,6 +59,9 @@ Reference apps use subscription paywalls to communicate value and convert users 
 | Daily Devotional For Women App | $2.35K | Free Trial - Soft Paywall | [Open](../apps/daily-devotional-for-women-app-1097349139.md) |
 | Orthodox Bible | $2.17K | No Free Trial - Soft Paywall | [Open](../apps/orthodox-bible-6446212792.md) |
 | BeBlessedMe | $1.97K | No Free Trial - Hard Paywall | [Open](../apps/beblessedme-6480235250.md) |
+| iTranslate Voice | $1.87K | Free Trial - Soft Paywall | [Open](../apps/itranslate-voice-522626820.md) |
+| Cointo-Recognition&collection | $1.85K | Free Trial - Soft Paywall | [Open](../apps/cointo-recognition-and-collection-6745925447.md) |
+| Verses - Bible Memory | $1.80K | Free Trial - Soft Paywall | [Open](../apps/verses-bible-memory-939461663.md) |
 
 ## What to study
 

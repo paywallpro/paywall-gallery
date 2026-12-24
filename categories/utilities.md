@@ -147,6 +147,12 @@ Utilities apps use subscription paywalls to communicate value and convert users 
 | Data Transfer - MobileTrans | $2.08K | No Free Trial - Soft Paywall | [Open](../apps/data-transfer-mobiletrans-1545867834.md) |
 | AI Summary - Meeting Notes | $2.07K | Free Trial - Soft Paywall | [Open](../apps/ai-summary-meeting-notes-6451444706.md) |
 | Screen Mirroring App: Smart TV | $1.94K | Free Trial - Soft Paywall | [Open](../apps/screen-mirroring-app-smart-tv-6471257645.md) |
+| Fast Cleaner - Clean Storage ! | $1.86K | Free Trial - Soft Paywall | [Open](../apps/fast-cleaner-clean-storage-1630121930.md) |
+| V Keyboard - DIY Themes, Fonts | $1.79K | Free Trial - Soft Paywall | [Open](../apps/v-keyboard-diy-themes-fonts-6444097535.md) |
+| AI Cleaner: Clean Up Storage+ | $1.78K | Free Trial - Soft Paywall | [Open](../apps/ai-cleaner-clean-up-storage-1641040766.md) |
+| Universal TV Remote™ Control | $1.77K | Free Trial - Soft Paywall | [Open](../apps/universal-tv-remote-control-6553976921.md) |
+| Authenticator App ™ | $1.75K | Free Trial - Soft Paywall | [Open](../apps/authenticator-app-6443508147.md) |
+| .SAFE | $1.74K | No Free Trial - Soft Paywall | [Open](../apps/safe-6747433325.md) |
 
 ## What to study
 

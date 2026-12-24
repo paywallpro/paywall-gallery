@@ -6,7 +6,7 @@ category: "Entertainment"
 paywall_type: "No Free Trial - Soft Paywall"
 pricing_model: "1 offer set across month, year"
 mrr: "$591.92K"
-rating: 4.66
+rating: 4.65
 versions_count: 4
 offers:
   - period: "month"
@@ -85,7 +85,7 @@ This pattern is useful for studying how the app presents subscription value, red
 
 | Metric | Value |
 |---|---:|
-| App Store rating | 4.66 |
+| App Store rating | 4.65 |
 | Category rank | #2 |
 | Estimated MRR | $591.92K |
 | Avg daily revenue | $923.05K |

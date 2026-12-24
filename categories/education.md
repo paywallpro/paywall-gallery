@@ -273,6 +273,14 @@ Education apps use subscription paywalls to communicate value and convert users 
 | Plant Identifier: ChatPlant AI | $2.01K | Free Trial - Soft Paywall | [Open](../apps/plant-identifier-chatplant-ai-6463208251.md) |
 | Curious World: Games for Kids | $1.94K | Free Trial - Soft Paywall | [Open](../apps/curious-world-games-for-kids-994556645.md) |
 | Symbolab - AI Math Solver App | $1.93K | Free Trial - Soft Paywall | [Open](../apps/symbolab-ai-math-solver-app-876942533.md) |
+| ReadingIQ | $1.88K | Free Trial - Soft Paywall | [Open](../apps/readingiq-1423345636.md) |
+| Kids Coloring Games & Drawing | $1.87K | No Free Trial - Soft Paywall | [Open](../apps/kids-coloring-games-and-drawing-6701986471.md) |
+| Preschool / Kindergarten Games | $1.87K | Free Trial - Soft Paywall, No Free Trial - Soft Paywall | [Open](../apps/preschool-kindergarten-games-1014434338.md) |
+| Burger Cooking Games for Kids | $1.82K | Free Trial - Soft Paywall | [Open](../apps/burger-cooking-games-for-kids-6444603938.md) |
+| Pinkfong Dino World: Kids Game | $1.81K | No Free Trial - Soft Paywall | [Open](../apps/pinkfong-dino-world-kids-game-990568268.md) |
+| CharmXP: AI Charisma Coach | $1.77K | No Free Trial - Hard Paywall | [Open](../apps/charmxp-ai-charisma-coach-6745228181.md) |
+| Endless Numbers | $1.76K | No Free Trial - Soft Paywall | [Open](../apps/endless-numbers-804360921.md) |
+| MarcoPolo World School | $1.74K | Free Trial - Soft Paywall | [Open](../apps/marcopolo-world-school-1193662404.md) |
 | LEGO® DUPLO® MARVEL | $992 | No Free Trial - Soft Paywall | [Open](../apps/lego-duplo-marvel-1573101225.md) |
 
 ## What to study

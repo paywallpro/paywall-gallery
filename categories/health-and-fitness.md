@@ -177,7 +177,12 @@ Health & Fitness apps use subscription paywalls to communicate value and convert
 | Replika - AI Friend | $2.12K | No Free Trial - Soft Paywall | [Open](../apps/replika-ai-friend-1158555867.md) |
 | Light: Chair Yoga Plan | $2.07K | No Free Trial - Soft Paywall, Free Trial - Soft Paywall | [Open](../apps/light-chair-yoga-plan-1635707277.md) |
 | stoic. journal & mental health | $2.07K | Free Trial - Soft Paywall | [Open](../apps/stoic-journal-and-mental-health-1312926037.md) |
+| Luvly: Face Yoga Exercises | $1.86K | Free Trial - Soft Paywall, No Free Trial - Soft Paywall | [Open](../apps/luvly-face-yoga-exercises-1490238689.md) |
+| Calo: AI Food Calorie Counter | $1.83K | Free Trial - Soft Paywall | [Open](../apps/calo-ai-food-calorie-counter-6447434453.md) |
 | Balance: Meditation & Sleep | $1.74K | Free Trial - Soft Paywall, No Free Trial - Soft Paywall | [Open](../apps/balance-meditation-and-sleep-1361356590.md) |
+| WeRise App | $1.74K | No Free Trial - Soft Paywall | [Open](../apps/werise-app-6474153357.md) |
+| Heart Beat: Heart Rate Monitor | $1.72K | Free Trial - Soft Paywall | [Open](../apps/heart-beat-heart-rate-monitor-6744920106.md) |
+| Death Clock: The Life Lab | $1.71K | Free Trial - Soft Paywall | [Open](../apps/death-clock-the-life-lab-6499554412.md) |
 | QUITTR - Break Free Now | $1.41K | No Free Trial - Soft Paywall | [Open](../apps/quittr-break-free-now-6532588521.md) |
 | Pillow: Sleep Tracker | $1.20K | Free Trial - Soft Paywall | [Open](../apps/pillow-sleep-tracker-878691772.md) |
 

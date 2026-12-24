@@ -104,6 +104,7 @@ Social Networking apps use subscription paywalls to communicate value and conver
 | Litstick - Best Stickers App | $2.12K | Free Trial - Soft Paywall | [Open](../apps/litstick-best-stickers-app-1472619338.md) |
 | tellonym - ask me anything | $1.92K | No Free Trial - Soft Paywall | [Open](../apps/tellonym-ask-me-anything-1265133033.md) |
 | Widgetable: BFF on Your Screen | $1.89K | No Free Trial - Soft Paywall, Currency Paywall | [Open](../apps/widgetable-bff-on-your-screen-1641107226.md) |
+| Familonet: GPS Find My Phone | $1.77K | No Free Trial - Soft Paywall | [Open](../apps/familonet-gps-find-my-phone-638696816.md) |
 
 ## What to study
 

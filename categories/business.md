@@ -79,6 +79,7 @@ Business apps often convert users by selling professional growth, productivity, 
 | SCAN ACE · PDF Scanner App | $2.51K | Free Trial - Soft Paywall | [Open](../apps/scan-ace-pdf-scanner-app-556500145.md) |
 | Billdu: Invoice Estimate Maker | $2.37K | No Free Trial - Soft Paywall | [Open](../apps/billdu-invoice-estimate-maker-527885754.md) |
 | Photo to PDF Convert Scanner + | $2.15K | Free Trial - Hard Paywall | [Open](../apps/photo-to-pdf-convert-scanner-1495971405.md) |
+| Scan Hero: PDF Scanner | $1.78K | Free Trial - Soft Paywall | [Open](../apps/scan-hero-pdf-scanner-1017261655.md) |
 
 ## What to study
 

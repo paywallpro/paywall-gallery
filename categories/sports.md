@@ -83,6 +83,8 @@ Sports apps use subscription paywalls to communicate value and convert users int
 | Jump AI: Jump Higher, Faster | $2.10K | Free Trial - Hard Paywall | [Open](../apps/jump-ai-jump-higher-faster-6748652914.md) |
 | Fantasy Football Hub: FPL Live | $2.00K | No Free Trial - Soft Paywall | [Open](../apps/fantasy-football-hub-fpl-live-1513399239.md) |
 | Tennis Channel | $1.91K | No Free Trial - Soft Paywall | [Open](../apps/tennis-channel-651092377.md) |
+| Golfboy:Launch Monitor | $1.79K | No Free Trial - Soft Paywall | [Open](../apps/golfboy-launch-monitor-1552366622.md) |
+| 94FEETOFGAME Basketball Drills | $1.73K | No Free Trial - Soft Paywall | [Open](../apps/94feetofgame-basketball-drills-1475428449.md) |
 | HuntStand: GPS Maps & Tools | $1.37K | No Free Trial - Soft Paywall | [Open](../apps/huntstand-gps-maps-and-tools-778772892.md) |
 | Real - Sports | $976 | No Free Trial - Soft Paywall | [Open](../apps/real-sports-1514546162.md) |
 

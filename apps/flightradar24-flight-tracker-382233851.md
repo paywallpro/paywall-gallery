@@ -6,7 +6,7 @@ category: "Travel"
 paywall_type: "No Free Trial - Soft Paywall, Free Trial - Soft Paywall"
 pricing_model: "3 offer sets across year, quarter"
 mrr: "$350.32K"
-rating: 4.84
+rating: 4.83
 versions_count: 5
 offers:
   - period: "year"
@@ -87,7 +87,7 @@ This pattern is useful for studying how the app presents subscription value, red
 
 | Metric | Value |
 |---|---:|
-| App Store rating | 4.84 |
+| App Store rating | 4.83 |
 | Category rank | #23 |
 | Estimated MRR | $350.32K |
 | Avg daily revenue | $28.61K |

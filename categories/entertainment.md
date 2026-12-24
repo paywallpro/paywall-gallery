@@ -147,6 +147,13 @@ Entertainment apps often rely on content value, exclusive access, free trials, a
 | Movie Night: Film & TV Picker | $2.02K | Free Trial - Soft Paywall | [Open](../apps/movie-night-film-and-tv-picker-1554471846.md) |
 | KOCOWA+: K-Dramas, Movies & TV | $1.97K | Free Trial - Soft Paywall | [Open](../apps/kocowa-k-dramas-movies-and-tv-1222389576.md) |
 | iFunny－funny videos，memes，GIFs | $1.97K | No Free Trial - Soft Paywall | [Open](../apps/ifunny-funny-videos-memes-gifs-429610587.md) |
+| DramaBite-Short Dramas & TV | $1.88K | Currency Paywall, No Free Trial - Soft Paywall | [Open](../apps/dramabite-short-dramas-and-tv-6468977935.md) |
+| Prank App, Voice Changer | $1.85K | No Free Trial - Soft Paywall | [Open](../apps/prank-app-voice-changer-1643675483.md) |
+| Soul Insight - AI Face Aging | $1.81K | No Free Trial - Soft Paywall, Free Trial - Soft Paywall | [Open](../apps/soul-insight-ai-face-aging-6737684983.md) |
+| MUBI: Stream Great Cinema | $1.79K | No Free Trial - Soft Paywall | [Open](../apps/mubi-stream-great-cinema-626148774.md) |
+| Noor Play | $1.79K | No Free Trial - Soft Paywall | [Open](../apps/noor-play-1313256232.md) |
+| Discover Streaming Originals | $1.71K | No Free Trial - Soft Paywall | [Open](../apps/discover-streaming-originals-6465524430.md) |
+| ShotShort-Dramas&Shorts | $1.71K | No Free Trial - Soft Paywall | [Open](../apps/shotshort-dramas-and-shorts-6472757546.md) |
 
 ## What to study
 

@@ -1,5 +1,5 @@
 ---
-app_name: "Suno - AI Songs, Music, Lyrics"
+app_name: "Suno - AI Songs & Music Maker"
 app_id: 6480136315
 developer: "Suno, Inc."
 category: "Music"
@@ -15,10 +15,10 @@ offers:
     prices: ["$96", "$289"]
 onboarding_count: 0
 walkthrough_count: 0
-app_detail_url: "https://www.paywallpro.app/apps/Suno---AI-Songs%2C-Music%2C-Lyrics-us?id=760982&utm_source=github&utm_medium=open_dataset&utm_campaign=paywall_gallery"
+app_detail_url: "https://www.paywallpro.app/apps/Suno---AI-Songs-&-Music-Maker-us?id=760982&utm_source=github&utm_medium=open_dataset&utm_campaign=paywall_gallery"
 ---
 
-# Suno - AI Songs, Music, Lyrics Paywall Analysis
+# Suno - AI Songs & Music Maker Paywall Analysis
 
 Category: Music
 Estimated MRR: $743.32K
@@ -28,11 +28,11 @@ Captured Version: 1.0.22
 Version Release Date: 2024-10-02
 
 View full case on PaywallPro:
-<a href="https://www.paywallpro.app/apps/Suno---AI-Songs%2C-Music%2C-Lyrics-us?id=760982&utm_source=github&utm_medium=open_dataset&utm_campaign=paywall_gallery" target="_blank" rel="noopener noreferrer">Open full case on PaywallPro</a>
+<a href="https://www.paywallpro.app/apps/Suno---AI-Songs-&-Music-Maker-us?id=760982&utm_source=github&utm_medium=open_dataset&utm_campaign=paywall_gallery" target="_blank" rel="noopener noreferrer">Open full case on PaywallPro</a>
 
 ## Snapshot
 
-Suno - AI Songs, Music, Lyrics is a Music app by Suno, Inc.. This compact public preview highlights representative iOS subscription paywall screens from the US storefront.
+Suno - AI Songs & Music Maker is a Music app by Suno, Inc.. This compact public preview highlights representative iOS subscription paywall screens from the US storefront.
 
 Its paywall is a useful reference for studying how apps in the Music category present subscription value, structure pricing, use trials, and reduce purchase friction.
 
@@ -40,7 +40,7 @@ The full PaywallPro page includes the complete screenshot set, version history, 
 
 ## Key Takeaways
 
-- Suno - AI Songs, Music, Lyrics uses the No Free Trial - Soft Paywall pattern in the Music category.
+- Suno - AI Songs & Music Maker uses the No Free Trial - Soft Paywall pattern in the Music category.
 - 4 distinct offer set(s) are visible in this capture, making it useful for comparing pricing variants, plan structure, or tiering strategy.
 - The paywall presents month, year option(s), which can help reveal how the app uses price anchoring and subscription framing.
 - The pricing structure shows how a leading Music app packages subscription value for its users.
@@ -49,16 +49,16 @@ The full PaywallPro page includes the complete screenshot set, version history, 
 
 Paywalls in the Music category need to communicate value quickly and make the subscription decision easy to understand.
 
-This Suno - AI Songs, Music, Lyrics paywall is worth studying because it shows how a real subscription app combines offer framing, pricing structure, visual hierarchy, and purchase flow into one conversion experience.
+This Suno - AI Songs & Music Maker paywall is worth studying because it shows how a real subscription app combines offer framing, pricing structure, visual hierarchy, and purchase flow into one conversion experience.
 
 For app builders, product managers, growth teams, and designers, this case can be used as a reference when researching pricing, trial strategy, subscription UX, or paywall redesign ideas.
 
 ## Screenshots
 
 <p align="center">
-  <a href="https://www.paywallpro.app/apps/Suno---AI-Songs%2C-Music%2C-Lyrics-us?id=760982&utm_source=github&utm_medium=open_dataset&utm_campaign=paywall_gallery" target="_blank" rel="noopener noreferrer"><img src="../screenshots/suno-ai-songs-music-lyrics-6480136315/cover.webp" width="220" alt="Suno - AI Songs, Music, Lyrics paywall screen 1"></a>
-  <a href="https://www.paywallpro.app/apps/Suno---AI-Songs%2C-Music%2C-Lyrics-us?id=760982&utm_source=github&utm_medium=open_dataset&utm_campaign=paywall_gallery" target="_blank" rel="noopener noreferrer"><img src="../screenshots/suno-ai-songs-music-lyrics-6480136315/paywall-annual-289.webp" width="220" alt="Annual $289"></a>
-  <a href="https://www.paywallpro.app/apps/Suno---AI-Songs%2C-Music%2C-Lyrics-us?id=760982&utm_source=github&utm_medium=open_dataset&utm_campaign=paywall_gallery" target="_blank" rel="noopener noreferrer"><img src="../screenshots/suno-ai-songs-music-lyrics-6480136315/paywall-monthly-30.webp" width="220" alt="Monthly $30"></a>
+  <a href="https://www.paywallpro.app/apps/Suno---AI-Songs-&-Music-Maker-us?id=760982&utm_source=github&utm_medium=open_dataset&utm_campaign=paywall_gallery" target="_blank" rel="noopener noreferrer"><img src="../screenshots/suno-ai-songs-and-music-maker-6480136315/cover.webp" width="220" alt="Suno - AI Songs & Music Maker paywall screen 1"></a>
+  <a href="https://www.paywallpro.app/apps/Suno---AI-Songs-&-Music-Maker-us?id=760982&utm_source=github&utm_medium=open_dataset&utm_campaign=paywall_gallery" target="_blank" rel="noopener noreferrer"><img src="../screenshots/suno-ai-songs-and-music-maker-6480136315/paywall-annual-289.webp" width="220" alt="Annual $289"></a>
+  <a href="https://www.paywallpro.app/apps/Suno---AI-Songs-&-Music-Maker-us?id=760982&utm_source=github&utm_medium=open_dataset&utm_campaign=paywall_gallery" target="_blank" rel="noopener noreferrer"><img src="../screenshots/suno-ai-songs-and-music-maker-6480136315/paywall-monthly-30.webp" width="220" alt="Monthly $30"></a>
 </p>
 
 ## Paywall Pattern
@@ -100,7 +100,7 @@ This pattern is useful for studying how the app presents subscription value, red
 
 ## What Builders Can Learn
 
-- How Suno - AI Songs, Music, Lyrics frames subscription value for users in the Music category.
+- How Suno - AI Songs & Music Maker frames subscription value for users in the Music category.
 - How the app structures pricing options and subscription periods.
 - How the paywall uses visual hierarchy to guide the purchase decision.
 - How trials, discounts, or offer sets are used to reduce purchase friction.
@@ -121,7 +121,7 @@ This is a limited public preview.
 
 For the full paywall history, complete screenshot set, onboarding flow, historical changes, pricing experiments, and deeper revenue analysis, visit:
 
-<a href="https://www.paywallpro.app/apps/Suno---AI-Songs%2C-Music%2C-Lyrics-us?id=760982&utm_source=github&utm_medium=open_dataset&utm_campaign=paywall_gallery" target="_blank" rel="noopener noreferrer">PaywallPro</a>
+<a href="https://www.paywallpro.app/apps/Suno---AI-Songs-&-Music-Maker-us?id=760982&utm_source=github&utm_medium=open_dataset&utm_campaign=paywall_gallery" target="_blank" rel="noopener noreferrer">PaywallPro</a>
 
 ---
 

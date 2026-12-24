@@ -32,6 +32,8 @@ Graphics & Design apps use subscription paywalls to communicate value and conver
 | Creati: Gen AI Content Creator | $2.26K | No Free Trial - Soft Paywall | [Open](../apps/creati-gen-ai-content-creator-6478513085.md) |
 | AI Logo Maker: Graphic Design | $2.12K | Free Trial - Hard Paywall | [Open](../apps/ai-logo-maker-graphic-design-1143390028.md) |
 | AI Interior Design - Interio | $1.91K | Free Trial - Soft Paywall | [Open](../apps/ai-interior-design-interio-6502518332.md) |
+| Dreamerland - AI Art & Video | $1.86K | Free Trial - Soft Paywall, Currency Paywall | [Open](../apps/dreamerland-ai-art-and-video-1666011539.md) |
+| Logo Maker - AI Art Design | $1.71K | No Free Trial - Soft Paywall | [Open](../apps/logo-maker-ai-art-design-6745779947.md) |
 
 ## What to study
 
